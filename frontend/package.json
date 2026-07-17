@@ -1,0 +1,21 @@
+{
+  "name": "official-document-assistant-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tiptap/extension-text-align": "^3.28.0",
+    "@tiptap/extension-underline": "^3.28.0",
+    "@tiptap/starter-kit": "^3.28.0",
+    "@tiptap/vue-3": "^3.28.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "pagedjs": "^0.4.3",
+    "vite": "^7.3.1",
+    "vue": "^3.5.26"
+  }
+}

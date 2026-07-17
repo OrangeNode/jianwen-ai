@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: official-document-assistant
+  mvc:
+    async:
+      request-timeout: 300000
+
+server:
+  port: 8080
+
+ai:
+  base-url: ${AI_BASE_URL:}
+  api-key: ${AI_API_KEY:}
+  model: ${AI_MODEL:}
